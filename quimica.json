@@ -1,0 +1,182 @@
+[
+  {
+    "question": "Qual é a fórmula molecular do ácido sulfúrico?",
+    "answers": [
+      { "option": "HCl", "correct": false },
+      { "option": "H2SO4", "correct": true },
+      { "option": "HNO3", "correct": false },
+      { "option": "CH4", "correct": false }
+    ],
+    "reforço": "H2SO4 — O ácido sulfúrico é um ácido forte e altamente corrosivo, composto por dois átomos de hidrogênio, um de enxofre e quatro de oxigênio."
+  },
+  {
+    "question": "O que é a tabela periódica dos elementos organizada principalmente por?",
+    "answers": [
+      { "option": "Número de prótons (número atômico)", "correct": true },
+      { "option": "Massa atômica", "correct": false },
+      { "option": "Eletronegatividade", "correct": false },
+      { "option": "Número de nêutrons", "correct": false }
+    ],
+    "reforço": "A tabela periódica moderna é organizada pelo número atômico, que representa o número de prótons no núcleo do átomo."
+  },
+  {
+    "question": "Qual das seguintes substâncias é uma base forte?",
+    "answers": [
+      { "option": "NaOH", "correct": true },
+      { "option": "NH3", "correct": false },
+      { "option": "H2SO4", "correct": false },
+      { "option": "HCl", "correct": false }
+    ],
+    "reforço": "NaOH — O hidróxido de sódio é uma base forte que se dissocia completamente em solução aquosa, liberando íons OH⁻."
+  },
+  {
+    "question": "Qual é o principal componente do vidro comum?",
+    "answers": [
+      { "option": "Carbonato de cálcio", "correct": false },
+      { "option": "Silicato de sódio", "correct": false },
+      { "option": "Óxido de magnésio", "correct": false },
+      { "option": "Dióxido de silício (SiO2)", "correct": true }
+    ],
+    "reforço": "O dióxido de silício (SiO₂) é o principal componente do vidro comum, responsável por sua estrutura amorfa e transparência."
+  },
+  {
+    "question": "Qual é o símbolo químico do oxigênio?",
+    "answers": [
+      { "option": "O₂", "correct": false },
+      { "option": "Ox", "correct": false },
+      { "option": "O", "correct": true },
+      { "option": "Oz", "correct": false }
+    ],
+    "reforço": "O símbolo químico do oxigênio é O, e seu gás molecular é O₂."
+  },
+  {
+    "question": "Qual é o número atômico do hidrogênio?",
+    "answers": [
+      { "option": "1", "correct": true },
+      { "option": "2", "correct": false },
+      { "option": "3", "correct": false },
+      { "option": "10", "correct": false }
+    ],
+    "reforço": "O hidrogênio é o primeiro elemento da tabela periódica, com número atômico 1."
+  },
+  {
+    "question": "A água é formada por quais elementos químicos?",
+    "answers": [
+      { "option": "Hidrogênio e carbono", "correct": false },
+      { "option": "Oxigênio e nitrogênio", "correct": false },
+      { "option": "Hidrogênio e oxigênio", "correct": true },
+      { "option": "Carbono e oxigênio", "correct": false }
+    ],
+    "reforço": "A molécula de água (H₂O) é composta por dois átomos de hidrogênio e um de oxigênio."
+  },
+  {
+    "question": "O sal de cozinha é composto por:",
+    "answers": [
+      { "option": "Cloro e potássio", "correct": false },
+      { "option": "Sódio e cloro", "correct": true },
+      { "option": "Enxofre e oxigênio", "correct": false },
+      { "option": "Cálcio e magnésio", "correct": false }
+    ],
+    "reforço": "O sal de cozinha (NaCl) é formado pela união do sódio e do cloro."
+  },
+  {
+    "question": "Qual é o estado físico do mercúrio à temperatura ambiente?",
+    "answers": [
+      { "option": "Sólido", "correct": false },
+      { "option": "Gasoso", "correct": false },
+      { "option": "Líquido", "correct": true },
+      { "option": "Plasma", "correct": false }
+    ],
+    "reforço": "O mercúrio é um metal que permanece líquido à temperatura ambiente."
+  },
+  {
+    "question": "O que mede o pH de uma substância?",
+    "answers": [
+      { "option": "Densidade", "correct": false },
+      { "option": "Temperatura", "correct": false },
+      { "option": "Acidez ou basicidade", "correct": true },
+      { "option": "Condutividade elétrica", "correct": false }
+    ],
+    "reforço": "O pH indica o grau de acidez ou basicidade de uma solução, variando de 0 a 14."
+  },
+  {
+    "question": "Qual gás é necessário para a respiração dos seres vivos?",
+    "answers": [
+      { "option": "Dióxido de carbono", "correct": false },
+      { "option": "Hidrogênio", "correct": false },
+      { "option": "Oxigênio", "correct": true },
+      { "option": "Nitrogênio", "correct": false }
+    ],
+    "reforço": "O oxigênio (O₂) é essencial para a respiração celular dos seres vivos."
+  },
+  {
+    "question": "Qual é o nome do processo que transforma o gelo em água?",
+    "answers": [
+      { "option": "Sublimação", "correct": false },
+      { "option": "Fusão", "correct": true },
+      { "option": "Vaporização", "correct": false },
+      { "option": "Condensação", "correct": false }
+    ],
+    "reforço": "A fusão é a mudança do estado sólido para o líquido, como no derretimento do gelo."
+  },
+  {
+    "question": "O composto H₂SO₄ é conhecido como:",
+    "answers": [
+      { "option": "Ácido clorídrico", "correct": false },
+      { "option": "Ácido sulfúrico", "correct": true },
+      { "option": "Ácido nítrico", "correct": false },
+      { "option": "Ácido acético", "correct": false }
+    ],
+    "reforço": "O H₂SO₄ é o ácido sulfúrico, um dos ácidos mais fortes e usados na indústria."
+  },
+  {
+    "question": "O CO₂ é um gás responsável por qual fenômeno ambiental?",
+    "answers": [
+      { "option": "Efeito estufa", "correct": true },
+      { "option": "Camada de ozônio", "correct": false },
+      { "option": "Chuva ácida", "correct": false },
+      { "option": "Inversão térmica", "correct": false }
+    ],
+    "reforço": "O dióxido de carbono (CO₂) contribui para o aquecimento global por intensificar o efeito estufa."
+  },
+  {
+    "question": "O etanol (C₂H₅OH) pertence a qual grupo funcional?",
+    "answers": [
+      { "option": "Éster", "correct": false },
+      { "option": "Aldeído", "correct": false },
+      { "option": "Álcool", "correct": true },
+      { "option": "Cetona", "correct": false }
+    ],
+    "reforço": "O etanol é um álcool, pois possui o grupo hidroxila (-OH) ligado a um carbono saturado."
+  },
+  {
+    "question": "O que são isótopos?",
+    "answers": [
+      { "option": "Átomos com mesmo número de nêutrons", "correct": false },
+      { "option": "Átomos diferentes com mesmo número de massa", "correct": false },
+      { "option": "Átomos do mesmo elemento com diferentes números de nêutrons", "correct": true },
+      { "option": "Átomos com cargas opostas", "correct": false }
+    ],
+    "reforço": "Isótopos são átomos do mesmo elemento com igual número de prótons, mas nêutrons diferentes."
+  },
+  {
+    "question": "Em uma reação redox, o que ocorre com o agente oxidante?",
+    "answers": [
+      { "option": "Perde prótons", "correct": false },
+      { "option": "Ganha elétrons (é reduzido)", "correct": true },
+      { "option": "Libera energia", "correct": false },
+      { "option": "É oxidado", "correct": false }
+    ],
+    "reforço": "O agente oxidante é reduzido, pois ganha elétrons durante a reação redox."
+  },
+  {
+    "question": "Qual é o produto principal da combustão completa de um hidrocarboneto?",
+    "answers": [
+      { "option": "Dióxido de carbono e água", "correct": true },
+      { "option": "Monóxido de carbono e fuligem", "correct": false },
+      { "option": "Oxigênio e calor", "correct": false },
+      { "option": "Hidrogênio e nitrogênio", "correct": false }
+    ],
+    "reforço": "Na combustão completa, o hidrocarboneto reage com oxigênio, formando CO₂ e H₂O."
+  }
+]
