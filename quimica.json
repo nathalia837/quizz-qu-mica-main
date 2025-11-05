@@ -178,5 +178,55 @@
       { "option": "Hidrogênio e nitrogênio", "correct": false }
     ],
     "reforço": "Na combustão completa, o hidrocarboneto reage com oxigênio, formando CO₂ e H₂O."
+  },
+  {
+    "question": "Qual é o nome da ligação química formada pela atração entre íons de cargas opostas?",
+    "answers": [
+      { "option": "Ligação covalente", "correct": false },
+      { "option": "Ligação metálica", "correct": false },
+      { "option": "Ligação iônica", "correct": true },
+      { "option": "Ligação de hidrogênio", "correct": false }
+    ],
+    "reforço": "A ligação iônica ocorre quando há transferência de elétrons entre átomos, formando íons com cargas opostas que se atraem."
+  },
+  {
+    "question": "Qual dessas substâncias é um exemplo de composto orgânico?",
+    "answers": [
+      { "option": "NaCl", "correct": false },
+      { "option": "CO₂", "correct": false },
+      { "option": "C₆H₁₂O₆", "correct": true },
+      { "option": "H₂O", "correct": false }
+    ],
+    "reforço": "A glicose (C₆H₁₂O₆) é um composto orgânico formado principalmente por carbono, hidrogênio e oxigênio."
+  },
+  {
+    "question": "O que indica o número de massa de um átomo?",
+    "answers": [
+      { "option": "A soma de prótons e elétrons", "correct": false },
+      { "option": "A soma de prótons e nêutrons", "correct": true },
+      { "option": "A quantidade de elétrons na camada de valência", "correct": false },
+      { "option": "O número de nêutrons apenas", "correct": false }
+    ],
+    "reforço": "O número de massa (A) é a soma do número de prótons e nêutrons presentes no núcleo do átomo."
+  },
+  {
+    "question": "Qual é o nome da mudança do estado gasoso diretamente para o sólido?",
+    "answers": [
+      { "option": "Condensação", "correct": false },
+      { "option": "Sublimação", "correct": false },
+      { "option": "Solidificação", "correct": false },
+      { "option": "Ressublimação", "correct": true }
+    ],
+    "reforço": "A ressublimação é a passagem direta do estado gasoso para o sólido, como ocorre com o vapor de iodo."
+  },
+  {
+    "question": "O que são catalisadores em uma reação química?",
+    "answers": [
+      { "option": "Substâncias que aumentam a temperatura da reação", "correct": false },
+      { "option": "Substâncias que participam da reação e são consumidas", "correct": false },
+      { "option": "Substâncias que aumentam a velocidade da reação sem serem consumidas", "correct": true },
+      { "option": "Substâncias que diminuem a energia de ativação e se transformam em produtos", "correct": false }
+    ],
+    "reforço": "Catalisadores aceleram reações químicas ao diminuir a energia de ativação, sem serem consumidos no processo."
   }
 ]
